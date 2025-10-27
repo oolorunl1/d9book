@@ -17,6 +17,7 @@ Local development works really well using Docker containers and [DDEV](https://g
 
 #### Drupal 10
 ```sh
+cd ~ #Docker on WSL2 can’t properly handle Linux file permissions better to work from home directory
 mkdir my-drupal10-site
 cd my-drupal10-site
 ddev config --project-type=drupal10 --docroot=web
